@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="e3cf9d7a-0bc9-4092-a09b-a889f4f1e19f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/Heart_Disease_Dataset.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Cecha_med_powiaz_choroba_serca.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Krzywa ROC dla wszystkich modeli.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Macierz pomyłek dla najlepszego modelu.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Statystyki_med_dot_chorob_serca.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Wykres strat dla sieci neuronowej.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Zestawienie Accuracy wszystkich modeli.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/coto.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/heart_disease_cleveland.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/heart_disease_cleveland.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/heart_disease_cleveland_CSV.csv.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/heart_disease_combined.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/heart_disease_combined.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/imputacja_2D_ca.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/imputacja_2D_chol.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/imputacja_2D_exang.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/imputacja_2D_fbs.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/imputacja_2D_restecg.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/imputacja_2D_slope.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/imputacja_2D_thal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/imputacja_2D_thalach.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/imputacja_2D_trestbps.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/porownanie_metryk.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/uzupelnienie_danych.png" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "jujuzboju"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/jujuzboju/Heart_Disease_Dataset.git",
+    "accountId": "af95d2ce-6a06-4e6d-bea0-f58442ec901c"
+  }
+}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3CoOdYE0VEbEJjbG9ERdEHnhvTG" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "ai.playground.ignore.import.keys.banner.in.settings": "true",
+    "git-widget-placeholder": "main",
+    "settings.editor.selected.configurable": "configurable.group.tools",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-1cd77e80b48f-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.32098.74" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e3cf9d7a-0bc9-4092-a09b-a889f4f1e19f" name="Changes" comment="" />
+      <created>1777048543690</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1777048543690</updated>
+      <workItem from="1777048544714" duration="17450000" />
+      <workItem from="1777293728453" duration="11000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Heart_Disease_Dataset$main.coverage" NAME="main Coverage Results" MODIFIED="1777147981398" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
